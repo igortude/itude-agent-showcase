@@ -30,6 +30,13 @@ Painel lateral que mostra, em tempo real, o que a conversa está usando:
   <img src="capturas/observatorio-claro.png" alt="Mesma conversa com o Observatório, tema claro">
 </p>
 
+## Tela inicial, nos temas escuro e claro
+
+<p align="center">
+  <img src="capturas/tela-inicial-escuro.png" width="49%" alt="Tela inicial, tema escuro">
+  <img src="capturas/tela-inicial-claro.png" width="49%" alt="Tela inicial, tema claro">
+</p>
+
 ## Importação de sessões do OpenCode
 
 Lista as sessões da instalação local do [OpenCode](https://opencode.ai) e permite
@@ -39,7 +46,21 @@ não usa modelo nenhum e não duplica o que já foi copiado. Anexos, saídas de
 ferramentas e sub-sessões ficam de fora.
 
 <p align="center">
-  <img src="capturas/importar-conversas-claro.png" alt="Janela de importação de sessões do OpenCode, tema claro">
+  <img src="capturas/importar-conversas-escuro.png" width="49%" alt="Janela de importação de sessões do OpenCode, tema escuro">
+  <img src="capturas/importar-conversas-claro.png" width="49%" alt="Janela de importação de sessões do OpenCode, tema claro">
+</p>
+
+## Encaminhar tarefas entre conversas
+
+Uma conversa pode passar uma tarefa para outra: você escolhe o destino, escreve
+o pedido e, se quiser, anexa as mensagens recentes como contexto. O envio é
+local, e nenhum modelo é acionado até você responder no destino. Lá, a tarefa
+aparece como um cartão com as opções de responder, abrir a conversa de origem
+ou remover a tarefa.
+
+<p align="center">
+  <img src="capturas/encaminhar-tarefa.png" width="49%" alt="Janela para encaminhar uma tarefa a outra conversa">
+  <img src="capturas/tarefa-recebida.png" width="49%" alt="Tarefa recebida na conversa de destino">
 </p>
 
 ## Resumos locais em Markdown
@@ -50,11 +71,32 @@ interações recentes, não a transcrição inteira, e preserva as anotações p
 escritas no arquivo. Os resumos só são consultados por modelos de nuvem se isso
 for ativado explicitamente.
 
-## Tela inicial
+## Do começo até aqui
+
+O projeto começou como um desenho de interface e foi virando aplicativo aos poucos.
+As telas abaixo ficam como registro dessa evolução. Algumas funções e textos
+mudaram desde então.
+
+**1. O primeiro desenho.** Mockup da tela de apresentação, feito antes de existir o aplicativo.
 
 <p align="center">
-  <img src="capturas/tela-inicial-escuro.png" alt="Tela inicial com atalhos de começo e Observatório, tema escuro">
+  <img src="capturas/inicio/01-mockup-apresentacao.png" alt="Mockup da tela de apresentação do iTude Agent">
 </p>
+
+**2. A primeira versão do app.** Já com o chat conversando com um modelo local, a
+pasta de trabalho no topo e o contador de tokens locais e na nuvem.
+
+<p align="center">
+  <img src="capturas/inicio/02-app-v1-inicio.png" width="49%" alt="Tela inicial da primeira versão do aplicativo">
+  <img src="capturas/inicio/03-app-v1-protecao-de-dados.png" width="49%" alt="Primeira versão mascarando um e-mail fictício antes de enviar para um modelo de nuvem">
+</p>
+
+A proteção de dados veio desde o início: antes de um pedido ir para um modelo de
+nuvem, dados pessoais como e-mails são trocados por marcadores e restaurados na
+resposta. No exemplo, o endereço é fictício.
+
+**3. Hoje.** Interface refinada, temas claro e escuro, Observatório, importação de
+sessões e encaminhamento de tarefas, como nas capturas do começo desta página.
 
 ## Princípios
 
