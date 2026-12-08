@@ -35,6 +35,10 @@ Os GIFs são sequências de capturas do aplicativo, não gravações ao vivo.
 | **Observatório** | Mostra modelo ativo, contexto estimado e consumo de tokens; separa uso local e em nuvem. |
 | **Ferramentas sob controle do usuário** | Inclui terminal e controle experimental do navegador, com confirmação a cada ação no navegador. |
 | **Revisão de extensões** | Coloca skills de terceiros em quarentena para análise antes da instalação. A análise não é garantia de segurança. |
+| **Modo Projeto (em desenvolvimento)** | Trabalha em uma pasta autorizada pelo usuário. Pedidos maiores começam com um plano; aprovar o plano não substitui a confirmação de alterações ou execuções. |
+| **Pesquisa em sites públicos** | Organiza links por seção e coleta o texto selecionado, com indicação de progresso e opção de interromper a coleta. |
+| **Aba Vagas** | Acompanha tarefas de busca de vagas com uma lista de progresso e mostra os pedidos de aprovação quando necessário. |
+| **Conectores MCP (experimental)** | Oferece prévia de configurações sem ativá-las e uma demonstração separada com dados sintéticos. |
 
 **Tecnologias:** Electron, Node.js, JavaScript, Ollama, Playwright MCP e Markdown.
 A suíte automatizada com `node:test` cobre, entre outros fluxos, memória,
