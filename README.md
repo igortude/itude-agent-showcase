@@ -4,13 +4,41 @@
 
 > **Este repositório é só uma demonstração.** Aqui não há código-fonte, instalador
 > nem instruções de uso. O iTude Agent é um projeto pessoal **em desenvolvimento**,
-> feito para uso próprio, e o código não está disponível. As capturas usam
-> conversas e dados fictícios.
+> em sua primeira versão. O código-fonte é privado. As demonstrações abaixo usam
+> capturas com conversas e dados fictícios.
 
 O iTude Agent é um assistente de IA para desktop, **local-first**: por padrão
 conversa com modelos que rodam na própria máquina pelo Ollama. Provedores de
 nuvem são opcionais e só entram quando escolhidos, e cada envio para fora fica
 visível na interface.
+
+## Demonstrações rápidas
+
+Os GIFs são sequências de capturas do aplicativo, não gravações ao vivo.
+
+**Encaminhar uma tarefa:** da criação do pedido ao cartão na conversa de destino.
+
+![Sequência do encaminhamento de uma tarefa entre conversas](demonstracoes/encaminhar-tarefa.gif)
+
+**Importar uma sessão:** da seleção de conversas do OpenCode à conversa aberta com o Observatório.
+
+![Sequência da importação para uma conversa com o Observatório aberto](demonstracoes/importacao-e-observatorio.gif)
+
+## O que o aplicativo faz
+
+| Recurso | Como funciona |
+| --- | --- |
+| **Chat local e nuvem opcional** | Usa modelos locais via Ollama. O uso de nuvem depende da escolha do usuário e fica visível na interface. |
+| **Anexos** | Extrai texto localmente de PDFs com texto, DOCX, ODT e RTF. |
+| **Histórico e memória** | Mantém conversas localmente e atualiza resumos em Markdown sem fazer outra chamada de IA. |
+| **Importação e encaminhamento** | Importa sessões de texto do OpenCode e permite encaminhar tarefas entre conversas, com contexto opcional. |
+| **Observatório** | Mostra modelo ativo, contexto estimado e consumo de tokens; separa uso local e em nuvem. |
+| **Ferramentas sob controle do usuário** | Inclui terminal e controle experimental do navegador, com confirmação a cada ação no navegador. |
+| **Revisão de extensões** | Coloca skills de terceiros em quarentena para análise antes da instalação. A análise não é garantia de segurança. |
+
+**Tecnologias:** Electron, Node.js, JavaScript, Ollama, Playwright MCP e Markdown.
+A suíte automatizada com `node:test` cobre, entre outros fluxos, memória,
+anexos, terminal, importação de sessões e controle do navegador.
 
 <p align="center">
   <img src="capturas/observatorio-escuro.png" alt="Conversa importada com o painel Observatório aberto, tema escuro">
@@ -105,8 +133,11 @@ sessões e encaminhamento de tarefas, como nas capturas do começo desta página
 
 ## Sobre o código
 
-O código não está público. Quem tiver interesse no projeto pode falar comigo
-pelo e-mail igortude@gmail.com.
+Esta vitrine não distribui o código-fonte nem o instalador. Se você está
+recrutando e quer avaliar o projeto, fale comigo pelo e-mail
+[igortude@gmail.com](mailto:igortude@gmail.com) ou pelo
+[LinkedIn](https://www.linkedin.com/in/igortude/). O acesso ao código é avaliado
+caso a caso e, quando autorizado, concedido de forma privada.
 
 ---
 
