@@ -14,7 +14,19 @@ visível na interface.
 
 ## Demonstrações rápidas
 
-Os GIFs são sequências de capturas do aplicativo, não gravações ao vivo.
+Os GIFs são sequências de capturas da interface do aplicativo, não gravações ao vivo.
+
+**Pesquisa em um guia de jogo:** seleção de seções, pergunta sobre esquiva, resposta com fonte e painel Observatório.
+
+![Demonstração da pesquisa sobre esquiva em um guia de jogo](demonstracoes/pesquisa-jogo-local.gif)
+
+A pesquisa do aplicativo pode responder com um modelo local do Ollama. **Neste GIF, a interface, a fonte e a resposta são dados de teste simulados; nenhum site foi consultado e nenhum modelo real foi executado.** A demonstração mostra o fluxo visual, não comprova uma execução local real.
+
+**Buscador de vagas:** lista, busca por texto ("dados") e filtro por Belo Horizonte.
+
+![Demonstração da busca e do filtro de vagas](demonstracoes/buscador-vagas.gif)
+
+Os cargos, empresas, notas e links desta demonstração são fictícios. O GIF não executa busca na web nem representa vagas abertas.
 
 **Encaminhar uma tarefa:** da criação do pedido ao cartão na conversa de destino.
 
@@ -36,8 +48,8 @@ Os GIFs são sequências de capturas do aplicativo, não gravações ao vivo.
 | **Ferramentas sob controle do usuário** | Inclui terminal e controle experimental do navegador, com confirmação a cada ação no navegador. |
 | **Revisão de extensões** | Coloca skills de terceiros em quarentena para análise antes da instalação. A análise não é garantia de segurança. |
 | **Modo Projeto (em desenvolvimento)** | Trabalha em uma pasta autorizada pelo usuário. Pedidos maiores começam com um plano; aprovar o plano não substitui a confirmação de alterações ou execuções. |
-| **Pesquisa em sites públicos** | Organiza links por seção e coleta o texto selecionado, com indicação de progresso e opção de interromper a coleta. |
-| **Aba Vagas** | Acompanha tarefas de busca de vagas com uma lista de progresso e mostra os pedidos de aprovação quando necessário. |
+| **Pesquisa em sites públicos** | Organiza páginas por seção, coleta o texto escolhido e responde com fontes usando o Ollama local. O uso de nuvem é opcional e exige autorização explícita por pergunta. |
+| **Aba Vagas** | Exibe vagas coletadas, pesquisa por cargo/empresa/cidade e filtra por critérios como BH, remoto, estágio e IA/dados. A busca externa tem controles e progresso próprios; o app não envia candidaturas automaticamente. |
 | **Conectores MCP (experimental)** | Oferece prévia de configurações sem ativá-las e uma demonstração separada com dados sintéticos. |
 
 **Tecnologias:** Electron, Node.js, JavaScript, Ollama, Playwright MCP e Markdown.
